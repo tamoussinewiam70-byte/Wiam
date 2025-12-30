@@ -1,0 +1,12 @@
+bady{
+    background-color: aliceblue;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+nav{
+    border: solid;
+    height: 30px;
+    width: 100%;
+    background-color: rgba(255,0,0,0.5);
+}
